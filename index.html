@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121522">
+<title>Neon Serve — Marketing Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#ff5a1f;--ink:#171827;--muted:#8c8da1;--bg:#f7f7fa;--line:#ebeaf2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+button,input{font:inherit}button{cursor:pointer}.app{min-height:100vh;display:flex}.sidebar{width:240px;flex:none;background:#121522;color:#fff;min-height:100vh;padding:16px;position:sticky;top:0}.brand{display:flex;align-items:center;gap:10px;padding:8px}.logo{width:38px;height:38px;border-radius:12px;background:var(--orange);display:grid;place-items:center;font-weight:800}.brand b{font-size:15px}.brand small{display:block;color:#6f7383;font-size:8px;margin-top:2px}.menu-title{color:#666b7d;font-size:9px;letter-spacing:2px;margin:28px 8px 8px}.nav{width:100%;border:0;background:transparent;color:#9ca0ae;text-align:left;padding:11px 10px;border-radius:11px;display:flex;align-items:center;gap:10px;font-size:11px;margin:2px 0}.nav.active{background:#252b3b;color:#fff}.nav .badge{margin-left:auto;background:var(--orange);color:#fff;border-radius:99px;padding:2px 6px;font-size:8px}.settings{border-top:1px solid #292d39;margin-top:auto;padding:13px 10px;color:#9296a5;font-size:11px}.main{flex:1;min-width:0}.topbar{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;z-index:10}.crumb{font-size:11px;color:var(--muted)}.top-actions{display:flex;align-items:center;gap:9px}.search{height:36px;border:1px solid var(--line);border-radius:11px;padding:0 12px;width:180px;outline:none;font-size:10px}.icon-btn{width:36px;height:36px;border:1px solid var(--line);border-radius:11px;background:#fff}.avatar{width:36px;height:36px;border-radius:11px;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:9px;font-weight:800}.hamb{display:none}.content{max-width:1450px;margin:auto;padding:28px}.eyebrow{font-size:9px;color:var(--orange);font-weight:800;letter-spacing:2px}.title{font-size:29px;font-weight:800;margin:5px 0}.sub{font-size:11px;color:var(--muted);margin:0}.row-head{display:flex;justify-content:space-between;gap:15px;align-items:end;margin-bottom:20px}.orange-btn{border:0;background:var(--orange);color:white;border-radius:11px;padding:10px 14px;font-size:10px;font-weight:700}.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:14px}.stat,.card{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 8px #15162a08}.stat{padding:15px}.stat-top{display:flex;justify-content:space-between}.stat-icon{width:34px;height:34px;border-radius:10px;background:#fff1eb;color:var(--orange);display:grid;place-items:center}.change{font-size:9px;font-weight:700;color:#16a34a}.change.down{color:#ef4444}.label{font-size:9px;color:var(--muted);margin-top:14px}.value{font-size:19px;font-weight:800;margin-top:3px}.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-bottom:14px}.card{padding:19px}.card h2{font-size:14px;margin:0 0 4px}.hint{font-size:10px;color:var(--muted);margin:0 0 12px}.chart-wrap{display:flex;align-items:center;justify-content:center;gap:24px;flex-wrap:wrap}.pie{width:230px;height:230px;border-radius:50%;position:relative;transform:rotate(-90deg)}.pie:after{content:"";position:absolute;inset:57px;background:#fff;border-radius:50%}.pie-center{position:absolute;z-index:2;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;transform:rotate(90deg)}.pie-center b{font-size:24px}.pie-center span{font-size:9px;color:var(--muted)}.legend{display:grid;grid-template-columns:repeat(2,minmax(120px,1fr));gap:7px}.legend button{border:0;background:#fafafd;border-radius:10px;padding:9px;text-align:left;display:flex;align-items:center;gap:7px;font-size:9px}.dot{width:9px;height:9px;border-radius:50%;flex:none}.legend b{margin-left:auto}.rank-item{width:100%;border:0;background:transparent;text-align:left;padding:5px 0 10px}.rank-line{display:flex;justify-content:space-between;font-size:10px;margin-bottom:5px}.bar{height:7px;background:#eeeef4;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px}.notice{margin-top:12px;background:#fff8f4;border:1px solid #ffe4d7;border-radius:11px;padding:11px;font-size:10px;color:#555b6d}.service-row{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1fr;padding:11px 0;border-top:1px solid var(--line);font-size:10px;align-items:center}.up{color:#16a34a;font-weight:700}.down{color:#ef4444;font-weight:700}.platform-head{display:flex;align-items:center;gap:12px;margin-bottom:20px}.back{width:36px;height:36px;border:1px solid var(--line);background:#fff;border-radius:11px}.platform-icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:22px}.detail-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:14px}.platform-summary{display:flex;align-items:center;gap:15px;flex-wrap:wrap}.platform-summary .grow{flex:1}.metric{border-left:1px solid var(--line);padding-left:18px;min-width:110px}.metric small{display:block;color:var(--muted);font-size:9px}.metric b{font-size:17px}.funnel-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.funnel-row{display:grid;grid-template-columns:90px 1fr 55px;gap:10px;align-items:center;margin:18px 0;font-size:10px}.hamb{border:0;background:transparent}.mobile-only{display:none}.overlay{display:none}
+@media(max-width:1050px){.stats,.detail-stats{grid-template-columns:repeat(3,1fr)}.grid2,.funnel-grid{grid-template-columns:1fr}.search{display:none}}
+@media(max-width:760px){.sidebar{position:fixed;left:0;z-index:50;transform:translateX(-105%);transition:.2s;width:245px}.sidebar.open{transform:translateX(0)}.overlay.show{display:block;position:fixed;inset:0;background:#0008;z-index:40}.hamb{display:block}.topbar{padding:0 14px}.content{padding:18px 13px}.row-head{align-items:start}.title{font-size:22px}.stats,.detail-stats{grid-template-columns:repeat(2,1fr)}.chart-wrap{gap:12px}.pie{width:205px;height:205px}.pie:after{inset:51px}.legend{width:100%}.service-row{grid-template-columns:1.5fr 1fr 1fr;gap:8px}.service-row span:nth-child(4),.service-row span:nth-child(5){display:none}.platform-summary{align-items:flex-start}.metric{border-left:0;padding-left:0}.mobile-only{display:block}.top-actions{gap:6px}.crumb{max-width:170px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:430px){.stats,.detail-stats{gap:8px}.stat{padding:12px}.value{font-size:17px}.label{font-size:8px}.card{padding:14px}.legend{grid-template-columns:1fr 1fr}.funnel-row{grid-template-columns:72px 1fr 45px}}
+</style>
+</head>
+<body>
+<div id="overlay" class="overlay"></div>
+<div class="app">
+<aside id="sidebar" class="sidebar">
+ <div class="brand"><div class="logo">N</div><div><b>neon<span style="color:#ff5a1f">serve</span></b><small>Growth command center</small></div></div>
+ <div class="menu-title">MAIN MENU</div>
+ <button class="nav active" id="navDash">▣ Dashboard</button>
+ <button class="nav" id="navPlatforms">◉ Platforms</button>
+ <button class="nav">◌ Leads <span class="badge">127</span></button>
+ <button class="nav">◈ Services</button><button class="nav">✓ Bookings</button><button class="nav">₹ Revenue</button><button class="nav">↗ Analytics</button>
+ <div class="settings">⚙ Settings</div>
+</aside>
+<main class="main">
+<header class="topbar"><div style="display:flex;align-items:center;gap:10px"><button id="hamb" class="hamb">☰</button><div class="crumb">Neon Serve › <b id="crumb">Dashboard</b></div></div><div class="top-actions"><input class="search" placeholder="Search..."><button class="icon-btn">♧</button><div class="avatar">HI</div></div></header>
+<section id="content" class="content"></section>
+</main>
+</div>
+<script>
+const DATA=[
+{id:"instagram",name:"Instagram",emoji:"◎",color:"#E1306C",interested:1180,clicks:5240,leads:420,conversions:96,spend:32000,revenue:142800},
+{id:"facebook",name:"Facebook",emoji:"f",color:"#1877F2",interested:760,clicks:3410,leads:280,conversions:61,spend:21000,revenue:91800},
+{id:"youtube",name:"YouTube",emoji:"▶",color:"#FF0033",interested:330,clicks:1620,leads:95,conversions:18,spend:9000,revenue:30200},
+{id:"twitter",name:"Twitter / X",emoji:"𝕏",color:"#111827",interested:120,clicks:480,leads:35,conversions:6,spend:3500,revenue:8900},
+{id:"google",name:"Google",emoji:"G",color:"#34A853",interested:540,clicks:2980,leads:190,conversions:55,spend:26000,revenue:103400},
+{id:"website",name:"Website",emoji:"⌂",color:"#F59E0B",interested:210,clicks:910,leads:80,conversions:21,spend:0,revenue:32700}
+];
+const SERVICES=[["AC Repair",840,214,240000,38],["Plumbing",620,170,150000,21],["Home Cleaning",510,102,82000,8],["Electrician",430,76,61000,-4],["Painting",180,19,45000,-18]];
+const fmt=x=>new Intl.NumberFormat("en-IN").format(Math.round(x));
+const rs=x=>"₹"+fmt(x);
+const totalLeads=()=>DATA.reduce((a,p)=>a+p.leads,0);
+function stat(label,value,change,down=false){return `<div class="stat"><div class="stat-top"><span class="stat-icon">◆</span><span class="change ${down?"down":""}">${down?"↓":"↑"} ${change}</span></div><div class="label">${label}</div><div class="value">${value}</div></div>`}
+function openPlatform(id){location.hash="platform/"+id}
+function home(){location.hash=""}
+function dashboard(){
+ const leads=totalLeads(),conv=DATA.reduce((a,p)=>a+p.conversions,0),spend=DATA.reduce((a,p)=>a+p.spend,0),rev=DATA.reduce((a,p)=>a+p.revenue,0);
+ const rank=[...DATA].sort((a,b)=>b.leads-a.leads);
+ let acc=0, stops=DATA.map(p=>{let s=acc/ leads*360;acc+=p.leads;return `${p.color} ${s}deg ${acc/leads*360}deg`}).join(",");
+ const legend=DATA.map(p=>`<button onclick="openPlatform('${p.id}')"><i class="dot" style="background:${p.color}"></i>${p.name}<b>${fmt(p.leads)}</b></button>`).join("");
+ const ranking=rank.map((p,i)=>`<button class="rank-item" onclick="openPlatform('${p.id}')"><div class="rank-line"><span>#${i+1} ${p.name}</span><b>${fmt(p.leads)}</b></div><div class="bar"><i style="width:${p.leads/rank[0].leads*100}%;background:${p.color}"></i></div></button>`).join("");
+ const services=SERVICES.map(s=>`<div class="service-row"><b>${s[0]}</b><span>${fmt(s[1])} leads</span><span>${fmt(s[2])} bookings</span><span>${rs(s[3])}</span><span class="${s[4]>=0?"up":"down"}">${s[4]>=0?"↑":"↓"} ${Math.abs(s[4])}%</span></div>`).join("");
+ document.getElementById("crumb").textContent="Dashboard";
+ document.getElementById("content").innerHTML=`
+ <div class="row-head"><div><div class="eyebrow">MARKETING INTELLIGENCE</div><div class="title">Neon Serve overview</div><p class="sub">See which platforms are bringing the most and fewest customers.</p></div><button class="orange-btn">Export report</button></div>
+ <div class="stats">${stat("Total leads",fmt(leads),"+18.4%")}${stat("Conversions",fmt(conv),"+14.7%")}${stat("Revenue",rs(rev),"+30.2%")}${stat("Ad spend",rs(spend),"+8.1%",true)}${stat("Conversion rate",(conv/leads*100).toFixed(1)+"%","+3.2%")}</div>
+ <div class="grid2">
+  <div class="card"><h2>Customers by platform</h2><p class="hint">Pie chart shows the share of leads from each platform. Tap a platform to see all its data.</p><div class="chart-wrap"><div class="pie" style="background:conic-gradient(${stops})"><div class="pie-center"><b>${fmt(leads)}</b><span>total leads</span></div></div><div class="legend">${legend}</div></div></div>
+  <div class="card"><h2>Platform ranking</h2><p class="hint">Highest to lowest lead generation.</p>${ranking}<div class="notice"><b>${rank[0].name}</b> is currently bringing the most leads. <b>${rank[rank.length-1].name}</b> is bringing the fewest.</div></div>
+ </div>
+ <div class="card"><h2>Service category growth</h2><p class="hint">Which services are growing and which need attention.</p>${services}</div>`;
+}
+function platform(id){
+ const p=DATA.find(x=>x.id===id);if(!p){home();return}
+ const cpl=p.spend/p.leads,cp=p.spend/p.conversions,rate=p.conversions/p.leads*100,roas=p.spend?p.revenue/p.spend:0;
+ document.getElementById("crumb").textContent=p.name;
+ const funnel=[["Interested",p.interested,100],["Clicks",p.clicks,72],["Leads",p.leads,48],["Conversions",p.conversions,29]];
+ document.getElementById("content").innerHTML=`
+ <div class="platform-head"><button class="back" onclick="home()">←</button><div class="platform-icon" style="background:${p.color}18;color:${p.color}">${p.emoji}</div><div><div class="eyebrow">PLATFORM DETAILS</div><div class="title">${p.name}</div><p class="sub">Complete performance data for this acquisition platform.</p></div></div>
+ <div class="detail-stats">${stat("Interested",fmt(p.interested),"+18.4%")}${stat("Clicks",fmt(p.clicks),"+12.8%")}${stat("Leads",fmt(p.leads),"+16.1%")}${stat("Conversions",fmt(p.conversions),"+14.2%")}${stat("Ad spend",p.spend?rs(p.spend):"₹0",p.spend?"+8.1%":"Organic",!!p.spend)}</div>
+ <div class="card" style="margin-bottom:14px"><div class="platform-summary"><div class="platform-icon" style="background:${p.color}18;color:${p.color}">${p.emoji}</div><div class="grow"><b>${p.name}</b><div class="hint" style="margin:3px 0 0">Acquisition channel</div></div><div class="metric"><small>ROAS</small><b>${roas.toFixed(2)}×</b></div><div class="metric"><small>CPL</small><b>${p.spend?rs(cpl):"₹0"}</b></div><div class="metric"><small>Cost / conversion</small><b>${p.spend?rs(cp):"₹0"}</b></div></div></div>
+ <div class="funnel-grid"><div class="card"><h2>Conversion funnel</h2><p class="hint">Interest → clicks → leads → conversions</p>${funnel.map(x=>`<div class="funnel-row"><span>${x[0]}</span><div class="bar"><i style="width:${x[2]}%;background:${p.color}"></i></div><b style="text-align:right">${fmt(x[1])}</b></div>`).join("")}</div>
+ <div class="card"><h2>All key statistics</h2>${[["Conversion rate",rate.toFixed(1)+"%"],["Cost per lead",p.spend?rs(cpl):"₹0"],["Cost per conversion",p.spend?rs(cp):"₹0"],["Revenue per lead",rs(p.revenue/p.leads)],["Attributed revenue",rs(p.revenue)]].map(x=>`<div style="display:flex;justify-content:space-between;padding:13px 0;border-top:1px solid var(--line);font-size:10px"><span style="color:var(--muted)">${x[0]}</span><b>${x[1]}</b></div>`).join("")}</div></div>
+ <div class="card" style="margin-top:14px"><h2>Services generating demand</h2><p class="hint">Break down this platform by Neon Serve service.</p><div class="grid2" style="margin:0">${SERVICES.slice(0,3).map((s,i)=>`<div style="background:#fafafd;border:1px solid var(--line);border-radius:11px;padding:14px"><b style="font-size:10px">${s[0]}</b><div class="value" style="margin-top:10px">${fmt(Math.round(p.leads*[.42,.28,.18][i]))}</div><span class="hint">attributed leads</span></div>`).join("")}</div></div>`;
+}
+function render(){const m=location.hash.match(/^#platform\/(.+)$/);m?platform(m[1]):dashboard()}
+document.getElementById("navDash").onclick=home;document.getElementById("navPlatforms").onclick=home;
+document.getElementById("hamb").onclick=()=>document.getElementById("sidebar").classList.add("open");
+document.getElementById("overlay").onclick=()=>document.getElementById("sidebar").classList.remove("open");
+window.addEventListener("hashchange",render);render();
+</script>
+</body>
+</html>
